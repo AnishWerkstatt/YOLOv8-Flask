@@ -168,7 +168,7 @@ def video_feed():
 # modify the rtsp stream as per your camera
 @app.route("/rtsp_feed")
 def rtsp_feed():
-    cap = cv2.VideoCapture('rtsp://username:password@192.168.29.126:554/cam/realmonitor?channel=1&subtype=0')
+    cap = cv2.VideoCapture('rtsp://your_username:your_password@your_ip_address:554/cam/realmonitor?channel=1&subtype=0')
 
     def generate():
         while True:
